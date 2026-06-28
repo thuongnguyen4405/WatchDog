@@ -1,0 +1,15 @@
+# ModelSim / QuestaSim generated files
+sim/work/
+sim/transcript
+sim/vsim.wlf
+sim/*.wlf
+sim/*.log
+
+# Temp files
+*~
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
